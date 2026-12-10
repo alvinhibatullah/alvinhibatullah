@@ -50,6 +50,8 @@ Saya berpengalaman mengerjakan pengolahan dan visualisasi data menggunakan **Pow
 
 ### Eksperimen, Mini-App, & Arsip Praktikum
 
+<!-- AUTO-REPOS:START -->
+
 | Repositori | Kategori / Bahasa | Deskripsi Singkat |
 | :--- | :--- | :--- |
 | [**Kicau-Kicau_Mania**](https://github.com/alvinhibatullah/Kicau-Kicau_Mania) | Python · OpenCV · MediaPipe | Filter webcam gestur jari menyentuh hidung dengan musik `kicau.mp3`, *warm glow*, GIF melayang, & ikon hati. |
@@ -64,6 +66,8 @@ Saya berpengalaman mengerjakan pengolahan dan visualisasi data menggunakan **Pow
 | [**alvinhibatullah.github.io**](https://github.com/alvinhibatullah/alvinhibatullah.github.io) | HTML · CSS · GitHub Pages | Halaman web statis profil mahasiswa yang dipublikasikan melalui GitHub Pages. |
 | [**latihan**](https://github.com/alvinhibatullah/latihan) | Java · HTML | Program konsol Java *linear search* pada array beserta template dasar HTML5. |
 | [**Claude-Beginner-**](https://github.com/alvinhibatullah/Claude-Beginner-) | Dokumentasi | Repositori awal untuk catatan, latihan, dan eksperimen pemula penggunaan Claude. |
+
+<!-- AUTO-REPOS:END -->
 
 ---
 
@@ -93,3 +97,5 @@ Tertarik berkolaborasi sebagai **Data Analyst** maupun pengembangan aplikasi And
 - **LinkedIn:** [linkedin.com/in/alvin-hibatullah-b67322328](https://www.linkedin.com/in/alvin-hibatullah-b67322328)
 - **GitHub:** [github.com/alvinhibatullah](https://github.com/alvinhibatullah)
 - **Web Profil:** [alvinhibatullah.github.io](https://alvinhibatullah.github.io/)
+
+<!-- PROFILE_STATE:{} -->

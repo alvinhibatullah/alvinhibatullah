@@ -1,102 +1,76 @@
 <div align="center">
 
-<p><sub>  PROFILE · ALVINHIBATULLAH · LIVE</sub></p>
-
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=alvinhibatullah"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=living-identity&label=VixhVrios&v=wow-living-identity-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/hero?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=living-identity&label=VixhVrios&v=wow-living-identity-1&mode=dark" width="100%" alt="VixhVrios animated Living Identity portrait and ASCII name" />
-</picture></a>
-<p><strong>Product-minded developer</strong> · the public internet</p>
-<p>Building useful things and sharing the work in public.</p>
-<p><a href="https://github.com/alvinhibatullah">GitHub</a></p>
-</div>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-
-<h2>Identity, with signal</h2>
-
-<table width="100%" style="display:table;width:100%;table-layout:fixed;">
-<tr>
-<td width="62%" valign="top"><p>Building useful things and sharing the work in public.</p><p><strong>Focus:</strong> `Jupyter Notebook` · `PHP` · `Blade`</p><p><sub>Thoughtful collaboration, ambitious products, and useful open source.</sub></p></td>
-<td width="38%" valign="top"><p><code>LIVE SIGNAL</code></p><p><strong>19</strong> repos<br /><strong>1</strong> stars<br /><strong>253</strong> contributions<br /><strong>4</strong> followers</p></td>
-</tr>
-</table>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-
-<h2>What moves the work</h2>
+<p><sub>PROFIL · ALVINHIBATULLAH · VIXHVRIOS</sub></p>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/highlights?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&items=Jupyter%20Notebook%3A%3ACurrent%20focus%7CPHP%3A%3AIn%20the%20build%20queue%7CBlade%3A%3AIn%20the%20build%20queue&variant=wow&v=wow-highlights-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/highlights?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&items=Jupyter%20Notebook%3A%3ACurrent%20focus%7CPHP%3A%3AIn%20the%20build%20queue%7CBlade%3A%3AIn%20the%20build%20queue&variant=wow&v=wow-highlights-1&mode=dark" width="100%" alt="VixhVrios animated profile highlights" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=living-identity&label=VixhVrios&v=wow-living-identity-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/hero?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=living-identity&label=VixhVrios&v=wow-living-identity-1&mode=dark" width="100%" alt="VixhVrios Living Identity banner" />
 </picture>
 
-<p align="center"><sub>Positioning is useful when the proof is close behind it.</sub></p>
+<p><strong>Alvin Hibatullah (VixhVrios)</strong> · S1 Sistem Informasi, Telkom University</p>
+<p>Membangun aplikasi web, mobile, eksperimen <em>computer vision</em>, dan eksplorasi data — lalu mendokumentasikannya secara terbuka di GitHub.</p>
+<p>
+  <a href="https://github.com/alvinhibatullah?tab=repositories">Repositori</a> ·
+  <a href="https://alvinhibatullah.github.io/">Web Profil</a>
+</p>
 
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
+</div>
 
-<h2>The tools behind the signal</h2>
+---
+
+## Tentang Saya
+
+Halo, saya **Alvin Hibatullah** (`@alvinhibatullah` / **VixhVrios**), mahasiswa **S1 Sistem Informasi, Fakultas Rekayasa Industri, Telkom University** (Angkatan 2024). Repositori di akun ini merangkum proyek pribadi, tugas kolaborasi, eksperimen interaktif, dan catatan praktikum kuliah lintas *stack*.
+
+- **Pengembangan Web:** Laravel, PHP native, React, Vite, JavaScript, HTML, & CSS.
+- **Pengembangan Mobile:** Flutter & Dart (*Clean Architecture*, Riverpod, & Firebase).
+- **Data & *Computer Vision*:** Python, Jupyter Notebook, Pandas, Scikit-learn, Streamlit, OpenCV, & MediaPipe.
+
+---
+
+## Proyek Pilihan
+
+| Proyek | Stack Utama | Ringkasan |
+| :--- | :--- | :--- |
+| [**Raise_yourLove**](https://github.com/alvinhibatullah/Raise_yourLove) | JavaScript · HTML · CSS | Animasi web *pixel art* (*4×4 Bayer dithering*) layar penuh tentang tangan monokrom meraih bunga merah crimson — lengkap dengan lirik karaoke sinkron & efek meteor kembang api. |
+| [**Finance-Frontend-REACT**](https://github.com/alvinhibatullah/Finance-Frontend-REACT) | React 19 · Vite · Chart.js | Aplikasi web frontend keuangan pribadi **Fin-Control 2.0** dengan grafik arus kas, pelacak rokok, berita pasar & harga kripto, serta asisten chat AI. |
+| [**Finance-Backend_REACT**](https://github.com/alvinhibatullah/Finance-Backend_REACT) | Laravel 13 · Sanctum | REST API backend pencatatan keuangan pribadi dengan autentikasi token, ringkasan saldo bulanan otomatis, kategori kustom, & pelacak rokok. |
+| [**cuaca**](https://github.com/alvinhibatullah/cuaca) | Flutter · Riverpod · Firebase | Aplikasi cuaca *Clean Architecture* dengan OpenWeatherMap API, peta radar 4 layer, *cache* offline Hive, *home widget*, & peringatan cuaca terjadwal via Cloud Functions. |
+| [**campus-lost-found**](https://github.com/alvinhibatullah/campus-lost-found) | Laravel 12 · Tailwind CSS 4 | Aplikasi web *Lost & Found* kampus dengan login Google OAuth, CRUD barang hilang/temuan, pengajuan klaim, log aktivitas, & ekspor laporan PDF. |
+| [**DATA_MINING_TUBES**](https://github.com/alvinhibatullah/DATA_MINING_TUBES) | Python · Jupyter · Streamlit | Tugas Besar Data Mining (CRISP-DM) klasifikasi serangan siber UAV menggunakan Random Forest & K-Means pada dataset DBMD lengkap dengan dashboard 4 tab. |
+
+### Eksperimen, Mini-App, & Arsip Praktikum
+
+| Repositori | Kategori / Bahasa | Deskripsi Singkat |
+| :--- | :--- | :--- |
+| [**Kicau-Kicau_Mania**](https://github.com/alvinhibatullah/Kicau-Kicau_Mania) | Python · OpenCV · MediaPipe | Filter webcam gestur jari menyentuh hidung dengan musik `kicau.mp3`, *warm glow*, GIF melayang, & ikon hati. |
+| [**Foto_Blur**](https://github.com/alvinhibatullah/Foto_Blur) | Python · OpenCV · MediaPipe | Filter webcam *real-time* yang otomatis menerapkan *Gaussian Blur* saat gestur *peace sign* terdeteksi. |
+| [**Country-With-a-difficult-clock**](https://github.com/alvinhibatullah/Country-With-a-difficult-clock) | Laravel 12 · JavaScript | Aplikasi web **Jam Dunia Interaktif** dengan 5 zona waktu bawaan dan kartu *toggle* dinamis. |
+| [**GWE-MODUL-3**](https://github.com/alvinhibatullah/GWE-MODUL-3) | Jupyter Notebook · Python | Penugasan Study Group GWE Modul 3 tentang *Exploratory Data Analysis* (EDA) data penjualan e-commerce (14 soal). |
+| [**WAD-TOPS-ALVIN-102022430022**](https://github.com/alvinhibatullah/WAD-TOPS-ALVIN-102022430022) | PHP · MySQL · Laravel | Kumpulan 4 Tugas Pendahuluan & 4 Jurnal praktikum *Web Application Development* (WAD). |
+| [**Week6**](https://github.com/alvinhibatullah/Week6) | PHP Native · MySQLi | CRUD Sistem Data Mahasiswa berpola MVC sederhana lengkap dengan unggah & hapus otomatis foto. |
+| [**MYCRUD**](https://github.com/alvinhibatullah/MYCRUD) | PHP Native · MySQLi | Latihan dasar operasi CRUD data mahasiswa menggunakan PHP prosedural. |
+| [**WEEK2**](https://github.com/alvinhibatullah/WEEK2) | PHP Native | Kumpulan latihan PHP dasar pekan ke-2 (variabel, kondisi, array, form `GET`/`POST`, & pola angka). |
+| [**COBA-ALL**](https://github.com/alvinhibatullah/COBA-ALL) | HTML · CSS | 10 latihan bertahap dasar HTML & CSS dari struktur tag awal hingga halaman profil mahasiswa. |
+| [**alvinhibatullah.github.io**](https://github.com/alvinhibatullah/alvinhibatullah.github.io) | HTML · CSS · GitHub Pages | Halaman web statis profil mahasiswa yang dipublikasikan melalui GitHub Pages. |
+| [**latihan**](https://github.com/alvinhibatullah/latihan) | Java · HTML | Program konsol Java *linear search* pada array beserta template dasar HTML5. |
+| [**Claude-Beginner-**](https://github.com/alvinhibatullah/Claude-Beginner-) | Dokumentasi | Repositori awal untuk catatan, latihan, dan eksperimen pemula penggunaan Claude. |
+
+---
+
+## Teknologi & Aktivitas GitHub
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-stack-1&mode=dark" width="100%" alt="VixhVrios animated technology stack" />
+  <img src="https://www.gitskins.com/api/section/stack?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-stack-1&mode=dark" width="100%" alt="Ringkasan stack teknologi VixhVrios" />
 </picture>
-
-<p align="center"><sub>Jupyter Notebook · PHP · Blade · JavaScript · Dart · CSS · HTML · Python · chosen for the work, not the trend</sub></p>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-
-<h2>Built, shipped, shared</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&repos=alvinhibatullah%2Fcampus-lost-found%2Calvinhibatullah%2FRaise_yourLove%2Calvinhibatullah%2FFinance-Backend_REACT%2Calvinhibatullah%2FFinance-Frontend-REACT&variant=wow&v=wow-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&repos=alvinhibatullah%2Fcampus-lost-found%2Calvinhibatullah%2FRaise_yourLove%2Calvinhibatullah%2FFinance-Backend_REACT%2Calvinhibatullah%2FFinance-Frontend-REACT&variant=wow&v=wow-projects-1&mode=dark" width="100%" alt="VixhVrios animated project constellation" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&repos=alvinhibatullah%2Fcampus-lost-found%2Calvinhibatullah%2FRaise_yourLove%2Calvinhibatullah%2FFinance-Backend_REACT%2Calvinhibatullah%2FFinance-Frontend-REACT&variant=wow-timeline&v=wow-timeline-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&repos=alvinhibatullah%2Fcampus-lost-found%2Calvinhibatullah%2FRaise_yourLove%2Calvinhibatullah%2FFinance-Backend_REACT%2Calvinhibatullah%2FFinance-Frontend-REACT&variant=wow-timeline&v=wow-timeline-1&mode=dark" width="100%" alt="VixhVrios animated project launch timeline" />
-</picture>
-
-<table width="100%">
-<tr>
-<td width="25%" valign="top"><p><strong><a href="https://github.com/alvinhibatullah/campus-lost-found">campus-lost-found</a></strong></p><p>A selected project from this public body of work.</p><p><sub>Blade · ⭐ 1</sub></p></td>
-<td width="25%" valign="top"><p><strong><a href="https://github.com/alvinhibatullah/Raise_yourLove">Raise_yourLove</a></strong></p><p>Animasi web pixel art layar penuh tentang tangan monokrom yang saling berebut meraih bunga merah crimson — lengkap dengan lirik karaoke sinkron &amp; efek</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
-<td width="25%" valign="top"><p><strong><a href="https://github.com/alvinhibatullah/Finance-Backend_REACT">Finance-Backend_REACT</a></strong></p><p>A selected project from this public body of work.</p><p><sub>Blade · ⭐ 0</sub></p></td>
-<td width="25%" valign="top"><p><strong><a href="https://github.com/alvinhibatullah/Finance-Frontend-REACT">Finance-Frontend-REACT</a></strong></p><p>A selected project from this public body of work.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
-</tr>
-</table>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-
-<h2>Momentum, made visible</h2>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-stats-1&mode=dark" width="100%" alt="VixhVrios animated GitHub signal" />
+  <img src="https://www.gitskins.com/api/section/stats?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-stats-1&mode=dark" width="100%" alt="Statistik GitHub VixhVrios" />
 </picture>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-
-<h2>The trail behind the work</h2>
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-heatmap-1&mode=dark" width="100%" alt="VixhVrios contribution energy field" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-heatmap-1&mode=dark" width="100%" alt="Heatmap kontribusi GitHub VixhVrios" />
 </picture>
-
-<p align="center"><sub>3 day current streak · 45 active days</sub></p>
-
-<p align="center"><sub>✦ ───────────────────────────── ✦</sub></p>
-
-<div align="center">
-<p><sub>KEEP THE SIGNAL MOVING</sub></p>
-<h2>Make something worth noticing</h2>
-<p>I like working with people who care about craft, context, and shipping the useful version.</p>
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/social?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-social-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/social?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-social-1&mode=dark" width="100%" alt="VixhVrios contact links" />
-</picture>
-<p><a href="https://github.com/alvinhibatullah">GitHub</a></p>
-<p><sub>VixhVrios · Wow Profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=alvinhibatullah">GitSkins</a></sub></p>
-</div>

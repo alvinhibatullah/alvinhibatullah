@@ -3,8 +3,8 @@
 <p><sub>PROFIL · ALVINHIBATULLAH · VIXHVRIOS</sub></p>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=living-identity&label=VixhVrios&v=wow-living-identity-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/hero?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=living-identity&label=VixhVrios&v=wow-living-identity-1&mode=dark" width="100%" alt="VixhVrios Living Identity banner" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=living-identity&label=VixhVrios&v=wow-living-identity-1&mode=light&_t=202612101709" />
+  <img src="https://www.gitskins.com/api/section/hero?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=living-identity&label=VixhVrios&v=wow-living-identity-1&mode=dark&_t=202612101709" width="100%" alt="VixhVrios Living Identity banner" />
 </picture>
 
 <p><strong>Alvin Hibatullah (VixhVrios)</strong><br />Software Developer (Android &amp; Web) · Data Analyst · S1 Sistem Informasi, Telkom University</p>
@@ -54,18 +54,21 @@ Saya berpengalaman mengerjakan pengolahan dan visualisasi data menggunakan **Pow
 
 | Repositori | Kategori / Bahasa | Deskripsi Singkat |
 | :--- | :--- | :--- |
-| [**Kicau-Kicau_Mania**](https://github.com/alvinhibatullah/Kicau-Kicau_Mania) | Python · OpenCV · MediaPipe | Filter webcam gestur jari menyentuh hidung dengan musik `kicau.mp3`, *warm glow*, GIF melayang, & ikon hati. |
-| [**Foto_Blur**](https://github.com/alvinhibatullah/Foto_Blur) | Python · OpenCV · MediaPipe | Filter webcam *real-time* yang otomatis menerapkan *Gaussian Blur* saat gestur *peace sign* terdeteksi. |
-| [**Country-With-a-difficult-clock**](https://github.com/alvinhibatullah/Country-With-a-difficult-clock) | Laravel 12 · JavaScript | Aplikasi web **Jam Dunia Interaktif** dengan 5 zona waktu bawaan dan kartu *toggle* dinamis. |
-| [**GWE-MODUL-3**](https://github.com/alvinhibatullah/GWE-MODUL-3) | Jupyter Notebook · Python | Penugasan Study Group GWE Modul 3 tentang *Exploratory Data Analysis* (EDA) data penjualan e-commerce (14 soal). |
-| [**WAD-TOPS-ALVIN-102022430022**](https://github.com/alvinhibatullah/WAD-TOPS-ALVIN-102022430022) | PHP · MySQL · Laravel | Kumpulan 4 Tugas Pendahuluan & 4 Jurnal praktikum *Web Application Development* (WAD). |
-| [**Week6**](https://github.com/alvinhibatullah/Week6) | PHP Native · MySQLi | CRUD Sistem Data Mahasiswa berpola MVC sederhana lengkap dengan unggah & hapus otomatis foto. |
-| [**MYCRUD**](https://github.com/alvinhibatullah/MYCRUD) | PHP Native · MySQLi | Latihan dasar operasi CRUD data mahasiswa menggunakan PHP prosedural. |
-| [**WEEK2**](https://github.com/alvinhibatullah/WEEK2) | PHP Native | Kumpulan latihan PHP dasar pekan ke-2 (variabel, kondisi, array, form `GET`/`POST`, & pola angka). |
-| [**COBA-ALL**](https://github.com/alvinhibatullah/COBA-ALL) | HTML · CSS | 10 latihan bertahap dasar HTML & CSS dari struktur tag awal hingga halaman profil mahasiswa. |
-| [**alvinhibatullah.github.io**](https://github.com/alvinhibatullah/alvinhibatullah.github.io) | HTML · CSS · GitHub Pages | Halaman web statis profil mahasiswa yang dipublikasikan melalui GitHub Pages. |
-| [**latihan**](https://github.com/alvinhibatullah/latihan) | Java · HTML | Program konsol Java *linear search* pada array beserta template dasar HTML5. |
-| [**Claude-Beginner-**](https://github.com/alvinhibatullah/Claude-Beginner-) | Dokumentasi | Repositori awal untuk catatan, latihan, dan eksperimen pemula penggunaan Claude. |
+| [**alvinhibatullah.github.io**](https://github.com/alvinhibatullah/alvinhibatullah.github.io) · ★ 1 | HTML · CSS · GitHub Pages | Halaman web statis profil mahasiswa yang dipublikasikan melalui GitHub Pages. |
+| [**Kalkulator**](https://github.com/alvinhibatullah/Kalkulator) | JavaScript | VOLT-01 PRO — Kalkulator web ilmiah elektrik dengan efek kilatan petir real-time di setiap klik kursor, pecahan bertingkat (a/b & S⇔D), mode Programmer, Solver Persamaan, dan Konverter Satuan. |
+| [**latihan**](https://github.com/alvinhibatullah/latihan) · ★ 1 | Java · HTML | Program konsol Java *linear search* pada array beserta template dasar HTML5. |
+| [**COBA-ALL**](https://github.com/alvinhibatullah/COBA-ALL) · ★ 1 | HTML · CSS | 10 latihan bertahap dasar HTML & CSS dari struktur tag awal hingga halaman profil mahasiswa. |
+| [**WEEK2**](https://github.com/alvinhibatullah/WEEK2) · ★ 1 | PHP Native | Kumpulan latihan PHP dasar pekan ke-2 (variabel, kondisi, array, form `GET`/`POST`, & pola angka). |
+| [**MYCRUD**](https://github.com/alvinhibatullah/MYCRUD) · ★ 1 | PHP Native · MySQLi | Latihan dasar operasi CRUD data mahasiswa menggunakan PHP prosedural. |
+| [**Week6**](https://github.com/alvinhibatullah/Week6) · ★ 1 | PHP Native · MySQLi | CRUD Sistem Data Mahasiswa berpola MVC sederhana lengkap dengan unggah & hapus otomatis foto. |
+| [**Country-With-a-difficult-clock**](https://github.com/alvinhibatullah/Country-With-a-difficult-clock) · ★ 1 | Laravel 12 · JavaScript | Aplikasi web **Jam Dunia Interaktif** dengan 5 zona waktu bawaan dan kartu *toggle* dinamis. |
+| [**WAD-TOPS-ALVIN-102022430022**](https://github.com/alvinhibatullah/WAD-TOPS-ALVIN-102022430022) · ★ 1 | PHP · MySQL · Laravel | Kumpulan 4 Tugas Pendahuluan & 4 Jurnal praktikum *Web Application Development* (WAD). |
+| [**GWE-MODUL-3**](https://github.com/alvinhibatullah/GWE-MODUL-3) · ★ 1 | Jupyter Notebook · Python | Penugasan Study Group GWE Modul 3 tentang *Exploratory Data Analysis* (EDA) data penjualan e-commerce (14 soal). |
+| [**Foto_Blur**](https://github.com/alvinhibatullah/Foto_Blur) · ★ 1 | Python · OpenCV · MediaPipe | Filter webcam *real-time* yang otomatis menerapkan *Gaussian Blur* saat gestur *peace sign* terdeteksi. |
+| [**Kicau-Kicau_Mania**](https://github.com/alvinhibatullah/Kicau-Kicau_Mania) · ★ 1 | Python · OpenCV · MediaPipe | Filter webcam gestur jari menyentuh hidung dengan musik `kicau.mp3`, *warm glow*, GIF melayang, & ikon hati. |
+| [**Claude-Beginner-**](https://github.com/alvinhibatullah/Claude-Beginner-) · ★ 1 | Dokumentasi | Repositori awal untuk catatan, latihan, dan eksperimen pemula penggunaan Claude. |
+
+<p><sub>Sinkron otomatis dari GitHub API · Repositori publik: <strong>20</strong> · Stars diterima: <strong>20</strong> · Followers: <strong>4</strong> · Diperbarui: 11 Des 2026, 00.09 WIB</sub></p>
 
 <!-- AUTO-REPOS:END -->
 
@@ -74,18 +77,18 @@ Saya berpengalaman mengerjakan pengolahan dan visualisasi data menggunakan **Pow
 ## Teknologi & Aktivitas GitHub
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-stack-1&mode=dark" width="100%" alt="Ringkasan stack teknologi VixhVrios" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-stack-1&mode=light&_t=202612101709" />
+  <img src="https://www.gitskins.com/api/section/stack?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-stack-1&mode=dark&_t=202612101709" width="100%" alt="Ringkasan stack teknologi VixhVrios" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-stats-1&mode=dark" width="100%" alt="Statistik GitHub VixhVrios" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-stats-1&mode=light&_t=202612101709" />
+  <img src="https://www.gitskins.com/api/section/stats?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-stats-1&mode=dark&_t=202612101709" width="100%" alt="Statistik GitHub VixhVrios" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-heatmap-1&mode=dark" width="100%" alt="Heatmap kontribusi GitHub VixhVrios" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-heatmap-1&mode=light&_t=202612101709" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=wow&v=wow-heatmap-1&mode=dark&_t=202612101709" width="100%" alt="Heatmap kontribusi GitHub VixhVrios" />
 </picture>
 
 ---
@@ -98,4 +101,4 @@ Tertarik berkolaborasi sebagai **Data Analyst** maupun pengembangan aplikasi And
 - **GitHub:** [github.com/alvinhibatullah](https://github.com/alvinhibatullah)
 - **Web Profil:** [alvinhibatullah.github.io](https://alvinhibatullah.github.io/)
 
-<!-- PROFILE_STATE:{} -->
+<!-- PROFILE_STATE:{"repos":20,"stars":20,"followers":4,"contributions":null,"latestPush":"2026-12-10T17:07:04Z"} -->

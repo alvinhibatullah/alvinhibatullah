@@ -21,7 +21,7 @@
 
 ## Tentang Saya
 
-Halo, saya **Alvin Hibatullah** (`@alvinhibatullah` / **VixhVrios**), seorang **Software Developer** dan penggiat **Data Analytics / Business Intelligence**, serta mahasiswa **S1 Sistem Informasi, Fakultas Rekayasa Industri, Telkom University** (Angkatan 2024).
+Halo, saya **Alvin Hibatullah** (`@alvinhibatullah` / **VixhVrios**), seorang **Software Developer** dan penggiat ,serta mahasiswa **S1 Sistem Informasi, Fakultas Rekayasa Industri, Telkom University** (Angkatan 2024).
 
 Saya berpengalaman mengerjakan pengolahan dan visualisasi data menggunakan **Power BI** dan **Looker Studio**, mengembangkan aplikasi **mobile (Android Studio / Flutter)** maupun **website (*full-stack*)**, serta cepat beradaptasi dengan berbagai perangkat lunak dan *tools* lintas bidang. Repositori di akun ini merangkum proyek pribadi, kolaborasi tim, eksperimen interaktif, hingga dokumentasi praktikum kuliah.
 

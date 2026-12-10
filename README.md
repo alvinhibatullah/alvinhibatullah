@@ -1,6 +1,6 @@
 <div align="center">
 
-<p><sub>WOW PROFILE · ALVINHIBATULLAH · LIVE</sub></p>
+<p><sub>  PROFILE · ALVINHIBATULLAH · LIVE</sub></p>
 
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=alvinhibatullah"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=alvinhibatullah&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F182677493%3Fu%3Df74ed4bebd1527972a64f9935ffd22ba21b01091%26v%3D4&variant=living-identity&label=VixhVrios&v=wow-living-identity-1&mode=light" />
